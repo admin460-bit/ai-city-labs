@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f5f7fb">
+  <title>مذاكرتي | رفيقك الدراسي</title>
+  <style>
+    :root{--bg:#f5f7fb;--surface:#fff;--surface-soft:#f8f9fd;--text:#20263b;--muted:#778097;--border:#e7eaf2;--primary:#6558d9;--primary-dark:#5045bd;--primary-soft:#eeecff;--success:#1e9b72;--success-soft:#e8f7f1;--warning:#d88a2d;--warning-soft:#fff5e7;--danger:#d95868;--danger-soft:#fff0f2;--shadow:0 8px 30px rgba(35,42,78,.05);--radius:20px}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;min-width:320px;color:var(--text);background:radial-gradient(circle at 90% 0%,rgba(101,88,217,.07),transparent 28rem),radial-gradient(circle at 0 40%,rgba(30,155,114,.04),transparent 24rem),var(--bg);font-family:Tahoma,Arial,"Segoe UI",sans-serif;line-height:1.6}body.modal-open{overflow:hidden}button,input,select{font:inherit}button{cursor:pointer}button,a,input,select{-webkit-tap-highlight-color:transparent}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid rgba(101,88,217,.25);outline-offset:3px}[hidden]{display:none!important}.icon{width:20px;height:20px;flex:0 0 auto;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}.svg-sprite{position:absolute;width:0;height:0;overflow:hidden}.topbar{max-width:1400px;margin:0 auto;padding:28px 32px 22px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{display:inline-flex;align-items:center;gap:12px;color:inherit;text-decoration:none}.brand-mark{width:48px;height:48px;display:grid;place-items:center;color:#fff;border-radius:15px;background:linear-gradient(145deg,#7569e8,#5145bd);box-shadow:0 7px 18px rgba(101,88,217,.22)}.brand-mark .icon{width:26px;height:26px}.brand strong,.brand small{display:block}.brand strong{font-size:23px;line-height:1.25;letter-spacing:-.5px}.brand small{margin-top:3px;color:var(--muted);font-size:12px}.topbar-meta{display:flex;align-items:center;gap:16px;color:var(--muted);font-size:13px}.avatar{width:38px;height:38px;display:grid;place-items:center;color:var(--primary);background:var(--primary-soft);border:1px solid #e1ddff;border-radius:50%;font-weight:bold}.app-layout{max-width:1400px;margin:0 auto;padding:0 32px 36px;display:grid;grid-template-columns:220px minmax(0,1fr);gap:24px;align-items:start}.sidebar{position:sticky;top:20px;padding:12px;background:rgba(255,255,255,.82);border:1px solid var(--border);border-radius:var(--radius);box-shadow:var(--shadow);backdrop-filter:blur(12px)}.side-nav{display:grid;gap:5px}.nav-item{width:100%;padding:11px 13px;display:flex;align-items:center;gap:11px;color:var(--muted);text-align:right;background:transparent;border:0;border-radius:12px;transition:color .2s,background .2s,transform .2s}.nav-item:hover{color:var(--primary);background:var(--surface-soft);transform:translateX(-2px)}.nav-item.active{color:var(--primary);background:var(--primary-soft);font-weight:bold}.nav-item .icon{width:19px;height:19px}.sidebar-note{margin:18px 7px 5px;padding:13px 10px;display:flex;align-items:flex-start;gap:8px;color:var(--muted);border-top:1px solid var(--border);font-size:11px;line-height:1.7}.sidebar-note .icon{width:16px;height:16px;margin-top:2px;color:var(--success)}.main-content{min-width:0}.view{animation:appear .25s ease both}@keyframes appear{from{opacity:0;transform:translateY(5px)}to{opacity:1;transform:translateY(0)}}.page-heading{margin:5px 0 24px;display:flex;align-items:flex-start;justify-content:space-between;gap:20px}.page-heading h1{margin:3px 0 5px;font-size:clamp(23px,3vw,30px);line-height:1.35;letter-spacing:-.5px}.page-heading p{margin:0;color:var(--muted);font-size:14px}.eyebrow{color:var(--primary);font-size:12px;font-weight:bold}.button{min-height:42px;padding:9px 17px;display:inline-flex;align-items:center;justify-content:center;gap:8px;border:1px solid transparent;border-radius:11px;font-weight:bold;font-size:13px;text-decoration:none;transition:transform .2s,box-shadow .2s,background .2s}.button:hover{transform:translateY(-2px)}.button.primary{color:#fff;background:linear-gradient(135deg,#7165e2,var(--primary-dark));box-shadow:0 6px 14px rgba(101,88,217,.18)}.button.primary:hover{box-shadow:0 8px 20px rgba(101,88,217,.28)}.button.secondary{color:var(--primary);background:var(--primary-soft);border-color:#e2deff}.button.ghost{color:var(--muted);background:var(--surface);border-color:var(--border)}.button.ghost:hover{color:var(--primary);border-color:#d8d2ff}.button.danger{color:#fff;background:var(--danger)}.button .icon{width:17px;height:17px}.icon-button{width:34px;height:34px;padding:0;display:inline-grid;place-items:center;color:var(--muted);background:transparent;border:0;border-radius:9px;transition:color .2s,background .2s}.icon-button:hover{color:var(--primary);background:var(--primary-soft)}.icon-button.delete:hover{color:var(--danger);background:var(--danger-soft)}.icon-button .icon{width:17px;height:17px}.stats-grid{margin-bottom:20px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}.stat-card{min-width:0;padding:17px;background:var(--surface);border:1px solid var(--border);border-radius:16px;box-shadow:var(--shadow)}.stat-top{display:flex;align-items:center;justify-content:space-between;gap:8px;color:var(--muted);font-size:12px}.stat-icon{width:32px;height:32px;display:grid;place-items:center;color:var(--primary);background:var(--primary-soft);border-radius:10px}.stat-icon.success{color:var(--success);background:var(--success-soft)}.stat-icon.warning{color:var(--warning);background:var(--warning-soft)}.stat-icon .icon{width:17px;height:17px}.stat-value{display:block;margin-top:9px;font-size:25px;line-height:1.2;letter-spacing:-.5px}.stat-note{display:block;margin-top:5px;color:var(--muted);font-size:11px}.dashboard-hero{position:relative;min-height:220px;margin-bottom:20px;padding:28px 30px;display:grid;grid-template-columns:1fr auto;align-items:center;gap:25px;overflow:hidden;color:#fff;border-radius:var(--radius);background:linear-gradient(125deg,#514bbf,#7165d9 65%,#8579e5);box-shadow:0 12px 28px rgba(81,75,191,.17)}.dashboard-hero:after{content:"";position:absolute;width:250px;height:250px;left:-80px;top:-130px;border:1px solid rgba(255,255,255,.13);border-radius:50%;box-shadow:0 0 0 28px rgba(255,255,255,.035),0 0 0 60px rgba(255,255,255,.025);pointer-events:none}.hero-content{position:relative;z-index:1}.hero-kicker{color:#dcd8ff;font-size:12px}.hero-content h2{margin:7px 0 8px;font-size:23px}.hero-content p{max-width:440px;margin:0 0 19px;color:#e4e1ff;font-size:13px}.hero-actions{display:flex;flex-wrap:wrap;gap:9px}.hero-actions .button.primary{color:var(--primary-dark);background:#fff;box-shadow:none}.hero-actions .button.ghost{color:#fff;background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.25)}.hero-ring{position:relative;z-index:1;width:142px;height:142px;padding:9px;display:grid;place-items:center;border-radius:50%;background:conic-gradient(#fff var(--ring-progress),rgba(255,255,255,.2) 0);transform:rotate(-35deg)}.hero-ring-inner{width:100%;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;border-radius:50%;background:#6759d0;transform:rotate(35deg)}.hero-ring strong{font-size:29px;line-height:1.2}.hero-ring span{margin-top:4px;color:#e4e1ff;font-size:11px}.dashboard-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:20px}.panel{min-width:0;padding:21px;background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);box-shadow:var(--shadow)}.panel-header{margin-bottom:16px;display:flex;align-items:center;justify-content:space-between;gap:12px}.panel-header h2,.panel-header h3{margin:0;font-size:16px}.text-button{padding:3px;color:var(--primary);background:none;border:0;font-size:12px;font-weight:bold}.text-button:hover{text-decoration:underline}.dashboard-list{display:grid;gap:10px}.list-row{min-width:0;padding:11px 12px;display:flex;align-items:center;gap:11px;background:var(--surface-soft);border:1px solid #f0f1f7;border-radius:12px}.list-row-main{min-width:0;flex:1}.list-row h3,.list-row p{margin:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.list-row h3{font-size:13px}.list-row p{margin-top:3px;color:var(--muted);font-size:11px}.list-time{flex:0 0 auto;color:var(--primary);font-size:11px;direction:ltr}.color-dot{width:9px;height:9px;flex:0 0 auto;display:inline-block;border-radius:50%;background:var(--dot-color,var(--primary))}.quick-actions{margin-top:20px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}.quick-action{padding:15px;display:flex;align-items:center;gap:10px;color:var(--text);text-align:right;background:var(--surface);border:1px solid var(--border);border-radius:14px;transition:border-color .2s,transform .2s}.quick-action:hover{border-color:#cec7ff;transform:translateY(-2px)}.quick-action .stat-icon{flex:0 0 auto}.quick-action strong,.quick-action small{display:block}.quick-action strong{font-size:12px}.quick-action small{margin-top:2px;color:var(--muted);font-size:10px}.subject-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.subject-card{min-width:0;padding:20px;position:relative;overflow:hidden;background:var(--surface);border:1px solid var(--border);border-top:4px solid var(--subject-color);border-radius:17px;box-shadow:var(--shadow)}.subject-card-top{display:flex;align-items:flex-start;justify-content:space-between;gap:10px}.subject-symbol{width:43px;height:43px;display:grid;place-items:center;color:var(--subject-color);background:var(--subject-soft);border-radius:13px}.subject-symbol .icon{width:22px;height:22px}.subject-card h2{margin:16px 0 5px;overflow:hidden;font-size:17px;text-overflow:ellipsis;white-space:nowrap}.subject-card>p{min-height:20px;margin:0;color:var(--muted);font-size:12px}.subject-progress{margin-top:20px}.progress-label{margin-bottom:7px;display:flex;justify-content:space-between;gap:8px;color:var(--muted);font-size:11px}.progress-label strong{color:var(--subject-color)}.progress-track{height:7px;overflow:hidden;background:#eef0f6;border-radius:10px}.progress-fill{height:100%;min-width:0;background:var(--subject-color,var(--primary));border-radius:inherit;transition:width .35s ease}.week-summary{margin-bottom:17px;display:flex;flex-wrap:wrap;gap:9px}.summary-chip{padding:7px 11px;color:var(--muted);background:var(--surface);border:1px solid var(--border);border-radius:9px;font-size:12px}.summary-chip strong{color:var(--text)}.week-grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:10px;align-items:start}.day-card{min-width:0;min-height:190px;padding:13px 10px;background:var(--surface);border:1px solid var(--border);border-radius:15px}.day-card.today{border-color:#cfc8ff;background:#fbfaff;box-shadow:0 0 0 2px rgba(101,88,217,.05)}.day-heading{min-height:30px;margin-bottom:12px;display:flex;align-items:center;justify-content:space-between;gap:5px}.day-heading h3{margin:0;font-size:13px}.today-badge{padding:2px 6px;color:var(--primary);background:var(--primary-soft);border-radius:5px;font-size:9px}.day-items{display:grid;gap:8px}.schedule-item{padding:10px 8px;background:var(--surface-soft);border:1px solid #eff0f6;border-radius:10px}.schedule-item-top{display:flex;align-items:center;gap:5px}.schedule-item-top strong{min-width:0;overflow:hidden;flex:1;font-size:11px;text-overflow:ellipsis;white-space:nowrap}.schedule-item time{display:block;margin-top:6px;color:var(--primary);font-size:10px;direction:ltr;text-align:right}.schedule-actions{margin-top:4px;display:flex;justify-content:left;direction:ltr}.schedule-actions .icon-button{width:25px;height:25px}.schedule-actions .icon{width:13px;height:13px}.day-empty{margin:20px 0;color:#a4aabc;text-align:center;font-size:11px}.task-toolbar{margin-bottom:17px;display:flex;align-items:center;justify-content:space-between;gap:12px}.filter-chips{display:flex;flex-wrap:wrap;gap:7px}.filter-chip{padding:7px 13px;color:var(--muted);background:var(--surface);border:1px solid var(--border);border-radius:9px;font-size:12px}.filter-chip.active{color:var(--primary);background:var(--primary-soft);border-color:#ded9ff;font-weight:bold}.task-count{color:var(--muted);font-size:12px;white-space:nowrap}.task-list{display:grid;gap:11px}.task-item{padding:16px;display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:13px;background:var(--surface);border:1px solid var(--border);border-radius:14px;box-shadow:0 3px 12px rgba(35,42,78,.025);transition:opacity .2s,border-color .2s}.task-item.completed{opacity:.68;background:var(--surface-soft)}.task-item:hover{border-color:#d9d4ff}.task-checkbox{width:21px;height:21px;margin:0;accent-color:var(--primary);cursor:pointer}.task-body{min-width:0}.task-body h3{margin:0;font-size:14px}.task-item.completed .task-body h3{text-decoration:line-through}.task-meta{margin-top:7px;display:flex;flex-wrap:wrap;align-items:center;gap:8px;color:var(--muted);font-size:11px}.subject-pill{padding:3px 8px;color:var(--pill-color,var(--primary));background:var(--pill-soft,var(--primary-soft));border-radius:6px;font-size:10px}.due-date.overdue{color:var(--danger)}.task-actions{display:flex;align-items:center;gap:3px}.status-badge{margin-left:5px;padding:4px 8px;color:var(--warning);background:var(--warning-soft);border-radius:6px;font-size:10px;white-space:nowrap}.status-badge.done{color:var(--success);background:var(--success-soft)}.empty-state{padding:42px 20px;text-align:center;background:var(--surface);border:1px dashed #dfe3ee;border-radius:var(--radius)}.empty-state .empty-icon{width:58px;height:58px;margin:0 auto 14px;display:grid;place-items:center;color:var(--primary);background:var(--primary-soft);border-radius:18px}.empty-state .empty-icon .icon{width:27px;height:27px}.empty-state h2,.empty-state h3{margin:0 0 6px;font-size:17px}.empty-state p{max-width:340px;margin:0 auto 18px;color:var(--muted);font-size:13px}.timer-layout{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(260px,.75fr);gap:20px;align-items:start}.timer-card{padding:27px;text-align:center;background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);box-shadow:var(--shadow)}.timer-mode-switch{width:fit-content;margin:0 auto 25px;padding:4px;display:flex;gap:4px;background:var(--surface-soft);border:1px solid var(--border);border-radius:12px}.timer-mode-button{padding:8px 15px;color:var(--muted);background:transparent;border:0;border-radius:8px;font-size:12px}.timer-mode-button.active{color:var(--primary);background:var(--surface);box-shadow:0 2px 7px rgba(35,42,78,.08);font-weight:bold}.timer-mode-button[data-mode=break].active{color:var(--warning)}.timer-ring{--timer-color:var(--primary);width:260px;height:260px;margin:0 auto;padding:11px;display:grid;place-items:center;border-radius:50%;background:conic-gradient(var(--timer-color) var(--timer-progress),#edf0f6 0);transition:background .3s}.timer-ring.break{--timer-color:var(--warning)}.timer-ring-inner{width:100%;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;background:var(--surface);border-radius:50%;box-shadow:inset 0 0 0 1px #f0f1f6}.timer-mode-label{color:var(--muted);font-size:13px}.timer-display{margin:8px 0 5px;color:var(--text);font-size:54px;font-weight:bold;line-height:1.2;letter-spacing:2px;direction:ltr}.timer-hint{color:var(--muted);font-size:11px}.timer-controls{margin-top:25px;display:flex;justify-content:center;flex-wrap:wrap;gap:9px}.timer-controls .button.primary{min-width:150px}.timer-status{min-height:24px;margin:17px 0 0;color:var(--muted);font-size:12px}.timer-side{display:grid;gap:16px}.timer-tip{padding:22px;color:#fff;background:linear-gradient(145deg,#272d49,#3c4569);border-radius:var(--radius)}.timer-tip .stat-icon{color:#dcd8ff;background:rgba(255,255,255,.12)}.timer-tip h2{margin:16px 0 7px;font-size:17px}.timer-tip p{margin:0;color:#c5cada;font-size:12px}.timer-today{text-align:center}.timer-today strong{display:block;margin:8px 0 2px;color:var(--primary);font-size:30px}.timer-today span{color:var(--muted);font-size:12px}.stats-hero{margin-bottom:20px;display:grid;grid-template-columns:auto 1fr;align-items:center;gap:25px}.stats-ring{--ring-progress:0deg;width:145px;height:145px;padding:10px;display:grid;place-items:center;border-radius:50%;background:conic-gradient(var(--primary) var(--ring-progress),#ececf5 0)}.stats-ring-inner{width:100%;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;background:var(--surface);border-radius:50%}.stats-ring strong{color:var(--primary);font-size:30px;line-height:1.2}.stats-ring span{margin-top:4px;color:var(--muted);font-size:11px}.stats-hero h2{margin:0 0 7px;font-size:21px}.stats-hero p{max-width:480px;margin:0;color:var(--muted);font-size:13px}.stats-columns{display:grid;grid-template-columns:1fr 1fr;gap:20px}.subject-progress-list,.chart{display:grid;gap:15px}.subject-progress-row-top{margin-bottom:6px;display:flex;justify-content:space-between;gap:10px;font-size:12px}.subject-progress-row-top span:last-child{color:var(--muted)}.chart{min-height:190px;padding-top:10px;grid-template-columns:repeat(7,minmax(0,1fr));align-items:end;gap:9px}.chart-column{min-width:0;height:175px;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:7px}.chart-value{color:var(--muted);font-size:10px}.chart-bar-wrap{width:100%;max-width:30px;height:125px;display:flex;align-items:flex-end;overflow:hidden;background:#f1f2f7;border-radius:7px 7px 4px 4px}.chart-bar{width:100%;min-height:5px;background:linear-gradient(0deg,var(--primary),#9288eb);border-radius:7px 7px 4px 4px}.chart-label{color:var(--muted);font-size:10px;white-space:nowrap}.modal-backdrop{position:fixed;z-index:100;inset:0;padding:20px;display:grid;place-items:center;background:rgba(30,35,58,.48);backdrop-filter:blur(5px)}.modal{width:min(100%,500px);max-height:90vh;padding:24px;overflow-y:auto;background:var(--surface);border:1px solid rgba(255,255,255,.6);border-radius:20px;box-shadow:0 25px 70px rgba(25,30,55,.22);animation:modal-in .2s ease both}@keyframes modal-in{from{opacity:0;transform:translateY(12px) scale(.98)}to{opacity:1;transform:translateY(0) scale(1)}}.modal-header{margin-bottom:21px;display:flex;align-items:center;justify-content:space-between;gap:15px}.modal-header h2{margin:0;font-size:20px}.form-grid{display:grid;gap:16px}.form-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}.field{display:grid;gap:7px;color:var(--text);font-size:13px;font-weight:bold}.field input,.field select{width:100%;min-height:45px;padding:10px 12px;color:var(--text);background:var(--surface-soft);border:1px solid var(--border);border-radius:10px;font-weight:normal;transition:border-color .2s,background .2s}.field input:focus,.field select:focus{background:#fff;border-color:var(--primary)}.field input[type=color]{height:45px;padding:5px;cursor:pointer}.field-hint{color:var(--muted);font-size:11px;font-weight:normal}.form-actions{margin-top:24px;padding-top:17px;display:flex;justify-content:left;gap:9px;border-top:1px solid var(--border)}.confirm-message{margin:0;color:var(--muted);font-size:14px}.toast{position:fixed;z-index:150;right:24px;bottom:24px;max-width:min(380px,calc(100vw - 48px));padding:13px 18px;color:#fff;background:#292f49;border-radius:12px;box-shadow:0 10px 30px rgba(25,30,55,.2);font-size:13px;animation:toast-in .2s ease both}@keyframes toast-in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}.footer{max-width:1400px;margin:0 auto;padding:0 32px 25px;color:#a0a6b7;text-align:center;font-size:11px}
+    .menu-toggle,.sidebar-mobile-header,.menu-backdrop{display:none}.menu-toggle{width:44px;height:44px;padding:0;place-items:center;color:var(--primary);background:var(--primary-soft);border:1px solid #e1ddff;border-radius:12px}.menu-toggle .icon{width:22px;height:22px}.sidebar-mobile-header{align-items:center;justify-content:space-between;gap:12px;margin:0 4px 16px;padding:0 4px 14px;border-bottom:1px solid var(--border)}.sidebar-mobile-header strong{font-size:17px}.menu-backdrop{position:fixed;inset:0;z-index:80;background:rgba(30,35,58,.42);backdrop-filter:blur(3px)}body.menu-open{overflow:hidden}
+    @media(max-width:1200px){.stats-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.subject-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.week-grid{grid-template-columns:repeat(4,minmax(0,1fr))}.quick-actions{grid-template-columns:repeat(2,minmax(0,1fr))}}
+    @media(max-width:1000px){.app-layout{grid-template-columns:1fr}.sidebar{position:static;padding:8px}.side-nav{display:flex;overflow-x:auto;gap:5px;scrollbar-width:thin}.nav-item{width:auto;flex:0 0 auto;white-space:nowrap}.nav-item:hover{transform:none}.sidebar-note{display:none}.dashboard-grid,.timer-layout,.stats-columns{grid-template-columns:1fr}.timer-side{grid-template-columns:1fr 1fr}}
+    @media(max-width:700px){.topbar{padding:20px 18px 17px}.app-layout{padding:0 18px 28px}.footer{padding:0 18px 22px}.today-label{display:none}.page-heading{margin-bottom:19px;flex-direction:column;gap:14px}.page-heading .button{width:100%}.dashboard-hero{padding:23px;grid-template-columns:1fr}.hero-ring{width:120px;height:120px;margin:0 auto}.hero-ring strong{font-size:25px}.week-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.task-toolbar{align-items:flex-start;flex-direction:column}.task-item{grid-template-columns:auto minmax(0,1fr);align-items:start}.task-actions{grid-column:2;justify-content:flex-start}.status-badge{margin-left:auto}.stats-hero{grid-template-columns:1fr;text-align:center}.stats-ring{margin:0 auto}.stats-hero p{margin:0 auto}.timer-side{grid-template-columns:1fr}}
+    @media(max-width:480px){.brand-mark{width:42px;height:42px;border-radius:13px}.brand strong{font-size:21px}.brand small{font-size:10px}.avatar{width:34px;height:34px}.stats-grid,.subject-grid,.quick-actions,.week-grid{grid-template-columns:1fr}.stats-grid{gap:10px}.stat-card{padding:14px}.stat-value{font-size:23px}.dashboard-hero{padding:21px}.hero-content h2{font-size:20px}.hero-actions{display:grid}.hero-actions .button{width:100%}.panel,.timer-card{padding:17px}.timer-ring{width:225px;height:225px}.timer-display{font-size:46px}.timer-mode-switch{width:100%}.timer-mode-button{flex:1}.form-row{grid-template-columns:1fr}.modal{padding:20px}.modal-backdrop{padding:12px}.form-actions{display:grid}.form-actions .button{width:100%}.toast{right:14px;bottom:14px;max-width:calc(100vw - 28px)}}
+        @media(max-width:700px){
+      html,body{max-width:100%;overflow-x:hidden}body{min-width:0}.app,.topbar,.app-layout,.main-content,.view,.sidebar,.side-nav,.panel,.stat-card,.subject-card,.task-item,.timer-card,.modal,#modalForm,.form-grid,.form-row,.field{min-width:0}.topbar{gap:10px}.topbar-meta{gap:8px;flex:0 0 auto}.menu-toggle{display:inline-grid;position:relative;z-index:95;flex:0 0 auto}.sidebar{position:fixed;top:0;right:0;bottom:0;left:auto;z-index:90;width:82vw;max-width:300px;max-height:100vh;max-height:100dvh;margin:0;padding:16px 12px;overflow-y:auto;overscroll-behavior:contain;border-radius:18px 0 0 18px;transform:translateX(100%);visibility:hidden;pointer-events:none;transition:transform .25s ease}.sidebar.open{transform:translateX(0);visibility:visible;pointer-events:auto}.sidebar-mobile-header{display:flex}.side-nav{display:grid;grid-template-columns:minmax(0,1fr);gap:6px;width:100%;max-width:100%;overflow:visible}.nav-item{width:100%;min-width:0;min-height:48px;padding:11px 12px;justify-content:flex-start;gap:10px;text-align:right;white-space:normal;line-height:1.5;font-size:14px;overflow-wrap:normal;word-break:normal;hyphens:none}.nav-item span{min-width:0;overflow-wrap:normal;word-break:normal;hyphens:none}.nav-item .icon{width:20px;height:20px}.sidebar-note{display:flex;margin:18px 4px 4px;font-size:12px;overflow-wrap:normal;word-break:normal}.menu-backdrop{display:block}.page-heading p{font-size:14px}.button{min-height:46px;max-width:100%;padding:10px 14px;font-size:14px;white-space:normal;overflow-wrap:normal;word-break:normal}.icon-button{width:40px;height:40px;flex:0 0 auto}.schedule-actions .icon-button{width:32px;height:32px}.panel-header{flex-wrap:wrap}.task-actions{flex-wrap:wrap;min-width:0}.task-body h3,.panel h2,.panel h3,.confirm-message,.toast,.field,.sidebar-note{overflow-wrap:normal;word-break:normal;hyphens:none}.filter-chip{min-height:42px;padding:8px 12px;font-size:13px;white-space:normal}.field input,.field select{min-width:0;max-width:100%;min-height:48px;font-size:16px}.modal-backdrop{max-width:100vw;padding:12px;overflow-x:hidden;overflow-y:auto}.modal{width:100%;max-width:500px;overflow-x:hidden;max-height:calc(100vh - 24px);max-height:calc(100dvh - 24px);padding:20px}.modal-header h2{font-size:20px;overflow-wrap:normal;word-break:normal}.form-actions .button{min-height:46px}.toast{left:14px;right:14px;bottom:14px;max-width:none}
+    }
+    @media(max-width:480px){
+      .topbar{padding:16px 14px 14px;gap:8px}.app-layout{padding:0 14px 24px}.footer{padding:0 14px 20px}.brand{gap:8px;min-width:0}.brand-mark{width:40px;height:40px}.brand strong{font-size:20px}.brand small{font-size:10px}.avatar{width:32px;height:32px}.menu-toggle{width:42px;height:42px}.stats-grid,.subject-grid,.quick-actions,.week-grid{grid-template-columns:minmax(0,1fr)}.stats-grid{gap:10px}.stat-card{padding:14px;min-width:0}.stat-top{font-size:13px}.stat-note{font-size:12px}.stat-value{font-size:24px}.page-heading h1{font-size:24px}.page-heading p{font-size:13px}.dashboard-hero{padding:20px;min-width:0}.hero-content h2{font-size:20px}.hero-content p{font-size:13px}.hero-actions{display:grid;min-width:0}.hero-actions .button{width:100%}.panel,.timer-card{padding:16px;min-width:0}.quick-action{padding:13px;min-width:0}.quick-action small{font-size:11px}.task-item{padding:13px;gap:9px;min-width:0}.task-body h3{font-size:14px;white-space:normal;overflow-wrap:normal;word-break:normal}.task-meta{font-size:12px}.task-actions{gap:2px}.icon-button{width:36px;height:36px}.schedule-actions .icon-button{width:30px;height:30px}.subject-card{padding:16px;min-width:0}.subject-card h2{white-space:normal;overflow-wrap:normal;word-break:normal;text-overflow:clip}.subject-progress-row-top{font-size:12px;gap:8px}.subject-progress-row-top span:first-child{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.empty-state{padding:28px 14px}.empty-state p{font-size:13px}.timer-ring{width:min(225px,100%);height:auto;aspect-ratio:1;max-width:100%}.timer-display{font-size:42px}.timer-mode-switch{width:100%;min-width:0}.timer-mode-button{flex:1;min-width:0;min-height:44px;padding:8px 6px;font-size:13px;white-space:normal}.modal{padding:17px;border-radius:16px}.modal-header{margin-bottom:16px;gap:8px}.form-grid,.form-row{gap:13px;min-width:0}.field{font-size:13px;min-width:0}.field-hint{font-size:11px}.form-actions{gap:8px}.form-actions .button{width:100%}.chart{grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;min-height:0}.chart-column{height:155px;min-width:0}.chart-bar-wrap{height:110px}.chart-label,.chart-value{font-size:10px;white-space:normal;text-align:center;overflow-wrap:normal;word-break:normal}
+    }
+    @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}
+  </style>
+</head>
+<body>
+  <svg class="svg-sprite" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-home" viewBox="0 0 24 24"><path d="m3 11 9-8 9 8"/><path d="M5 10v10h14V10M9 20v-6h6v6"/></symbol>
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2Z"/><path d="M8 7h8M8 11h6"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 11h18M8 15h.01M12 15h.01M16 15h.01M8 18h.01M12 18h.01"/></symbol>
+    <symbol id="i-check-square" viewBox="0 0 24 24"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></symbol>
+    <symbol id="i-timer" viewBox="0 0 24 24"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l3 2M9 2h6M12 2v3M18 6l2-2"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M3 3v18h18"/><path d="m7 16 4-5 4 3 5-7"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="i-edit" viewBox="0 0 24 24"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></symbol>
+    <symbol id="i-trash" viewBox="0 0 24 24"><path d="M3 6h18M8 6V4h8v2M19 6l-1 15H6L5 6M10 11v5M14 11v5"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path d="m8 5 11 7-11 7Z"/></symbol>
+    <symbol id="i-pause" viewBox="0 0 24 24"><path d="M8 5v14M16 5v14"/></symbol>
+    <symbol id="i-reset" viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></symbol>
+    <symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></symbol>
+    <symbol id="i-sparkles" viewBox="0 0 24 24"><path d="m12 3 1.5 4.5L18 9l-4.5 1.5L12 15l-1.5-4.5L6 9l4.5-1.5Z M19 15l.7 2.3L22 18l-2.3.7L19 21l-.7-2.3L16 18l2.3-.7Z M5 2l.7 2.3L8 5l-2.3.7L5 8l-.7-2.3L2 5l2.3-.7Z"/></symbol>
+    <symbol id="i-lock" viewBox="0 0 24 24"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3M12 14v3"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M19 12H5M12 19l-7-7 7-7"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
+    <symbol id="i-coffee" viewBox="0 0 24 24"><path d="M17 8h1a4 4 0 0 1 0 8h-1M3 8h14v7a5 5 0 0 1-5 5H8a5 5 0 0 1-5-5Z M6 2v3M10 2v3M14 2v3"/></symbol>
+  </svg>
+  <div class="app">
+    <header class="topbar">
+      <a class="brand" href="#" data-view="dashboard" aria-label="مذاكرتي - الصفحة الرئيسية"><span class="brand-mark"><svg class="icon" aria-hidden="true"><use href="#i-book"></use></svg></span><span><strong>مذاكرتي</strong><small>رفيقك الدراسي</small></span></a>
+      <div class="topbar-meta"><button class="menu-toggle" id="menuToggle" type="button" data-action="toggle-menu" aria-label="فتح قائمة التنقل" aria-controls="appSidebar" aria-expanded="false"><svg class="icon" aria-hidden="true"><use href="#i-menu"></use></svg></button><span class="today-label" id="todayLabel"></span><span class="avatar" aria-hidden="true">م</span></div>
+    </header>
+    <div class="app-layout">
+      <aside class="sidebar" id="appSidebar"><div class="sidebar-mobile-header"><strong>التنقل</strong><button class="icon-button sidebar-close" type="button" data-action="close-menu" aria-label="إغلاق قائمة التنقل"><svg class="icon" aria-hidden="true"><use href="#i-close"></use></svg></button></div><nav class="side-nav" aria-label="التنقل الرئيسي">
+        <button class="nav-item active" type="button" data-view="dashboard"><svg class="icon" aria-hidden="true"><use href="#i-home"></use></svg><span>الرئيسية</span></button>
+        <button class="nav-item" type="button" data-view="subjects"><svg class="icon" aria-hidden="true"><use href="#i-book"></use></svg><span>المواد الدراسية</span></button>
+        <button class="nav-item" type="button" data-view="schedule"><svg class="icon" aria-hidden="true"><use href="#i-calendar"></use></svg><span>الجدول الأسبوعي</span></button>
+        <button class="nav-item" type="button" data-view="tasks"><svg class="icon" aria-hidden="true"><use href="#i-check-square"></use></svg><span>المهام الدراسية</span></button>
+        <button class="nav-item" type="button" data-view="timer"><svg class="icon" aria-hidden="true"><use href="#i-timer"></use></svg><span>مؤقت التركيز</span></button>
+        <button class="nav-item" type="button" data-view="stats"><svg class="icon" aria-hidden="true"><use href="#i-chart"></use></svg><span>الإحصائيات</span></button>
+      </nav><div class="sidebar-note"><svg class="icon" aria-hidden="true"><use href="#i-lock"></use></svg><span>بياناتك محفوظة على هذا الجهاز فقط، وتبقى معك عند إعادة فتح التطبيق.</span></div></aside>
+      <main class="main-content">
+        <section class="view" id="view-dashboard" data-view-panel="dashboard"><div id="dashboardContent"></div></section>
+        <section class="view" id="view-subjects" data-view-panel="subjects" hidden><div class="page-heading"><div><span class="eyebrow">نظّم دراستك</span><h1>المواد الدراسية</h1><p>أضف موادك وتابع إنجازك في كل مادة.</p></div><button class="button primary" type="button" data-action="add-subject"><svg class="icon" aria-hidden="true"><use href="#i-plus"></use></svg>إضافة مادة</button></div><div id="subjectsContent"></div></section>
+        <section class="view" id="view-schedule" data-view-panel="schedule" hidden><div class="page-heading"><div><span class="eyebrow">أسبوع أكثر تنظمًا</span><h1>الجدول الأسبوعي</h1><p>وزّع حصص المذاكرة على أيام الأسبوع.</p></div><button class="button primary" type="button" data-action="add-schedule"><svg class="icon" aria-hidden="true"><use href="#i-plus"></use></svg>إضافة حصة</button></div><div id="scheduleContent"></div></section>
+        <section class="view" id="view-tasks" data-view-panel="tasks" hidden><div class="page-heading"><div><span class="eyebrow">خطوة بخطوة</span><h1>المهام الدراسية</h1><p>أضف مهامك وحدد ما أنجزته منها.</p></div><button class="button primary" type="button" data-action="add-task"><svg class="icon" aria-hidden="true"><use href="#i-plus"></use></svg>إضافة مهمة</button></div><div id="tasksContent"></div></section>
+        <section class="view" id="view-timer" data-view-panel="timer" hidden><div class="page-heading"><div><span class="eyebrow">ركّز على الحاضر</span><h1>مؤقت التركيز</h1><p>جلسة تركيز 25 دقيقة تليها استراحة 5 دقائق.</p></div></div><div class="timer-layout"><div class="timer-card"><div class="timer-mode-switch" aria-label="نوع الجلسة"><button class="timer-mode-button active" type="button" data-action="timer-mode" data-mode="focus">تركيز 25 د</button><button class="timer-mode-button" type="button" data-action="timer-mode" data-mode="break">استراحة 5 د</button></div><div class="timer-ring" id="timerRing"><div class="timer-ring-inner"><span class="timer-mode-label" id="timerModeLabel">جلسة تركيز</span><strong class="timer-display" id="timerDisplay">25:00</strong><span class="timer-hint" id="timerHint">جاهز للبدء؟</span></div></div><div class="timer-controls"><button class="button primary" id="timerToggle" type="button" data-action="timer-toggle"><svg class="icon" aria-hidden="true"><use href="#i-play"></use></svg>ابدأ التركيز</button><button class="button ghost" type="button" data-action="timer-reset"><svg class="icon" aria-hidden="true"><use href="#i-reset"></use></svg>إعادة ضبط</button></div><p class="timer-status" id="timerStatus" aria-live="polite">اختَر مهمة وابدأ التركيز بهدوء.</p></div><div class="timer-side"><div class="timer-tip"><span class="stat-icon"><svg class="icon" aria-hidden="true"><use href="#i-sparkles"></use></svg></span><h2>جودة المذاكرة أهم من مدتها</h2><p>أبعد الهاتف عنك، وابدأ بمهمة واحدة واضحة. بعد كل جلسة تركيز، خذ استراحة قصيرة لتجديد نشاطك.</p></div><div class="panel timer-today"><span class="stat-icon success"><svg class="icon" aria-hidden="true"><use href="#i-clock"></use></svg></span><strong id="timerTodayMinutes">0 د</strong><span>وقت تركيز اليوم</span></div></div></div></section>
+        <section class="view" id="view-stats" data-view-panel="stats" hidden><div class="page-heading"><div><span class="eyebrow">شاهد تقدمك</span><h1>الإحصائيات</h1><p>أرقام بسيطة تساعدك على الحفاظ على تقدمك.</p></div></div><div id="statsContent"></div></section>
+      </main>
+    </div>
+    <footer class="footer">مذاكرتي · مساحة هادئة لتنظيم يومك الدراسي · بياناتك ملكك</footer>
+  </div>
+  <div class="menu-backdrop" id="menuBackdrop" data-action="close-menu" aria-hidden="true" hidden></div>
+  <div class="modal-backdrop" id="modalBackdrop" hidden><section class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><div class="modal-header"><h2 id="modalTitle"></h2><button class="icon-button" type="button" data-action="close-modal" aria-label="إغلاق النافذة"><svg class="icon" aria-hidden="true"><use href="#i-close"></use></svg></button></div><form id="modalForm"></form></section></div>
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+  <script>
+    (() => {
+      'use strict';
+      const STORAGE_KEY = 'mudakirati:data:v1';
+      const DAYS = ['السبت', 'الأحد', 'الاثنين', 'الثلاثاء', 'الأربعاء', 'الخميس', 'الجمعة'];
+      const COLORS = ['#6558d9', '#1e9b72', '#d88a2d', '#d95868', '#3984c6', '#9a62b5'];
+      const FOCUS_DURATION = 25 * 60;
+      const BREAK_DURATION = 5 * 60;
+      const $ = (selector, root = document) => root.querySelector(selector);
+      const $$ = (selector, root = document) => Array.from(root.querySelectorAll(selector));
+      const icon = name => `<svg class="icon" aria-hidden="true"><use href="#i-${name}"></use></svg>`;
+      const escapeHtml = value => String(value ?? '').replace(/[&<>"']/g, character => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[character]);
+      const uid = () => globalThis.crypto && typeof globalThis.crypto.randomUUID === 'function' ? globalThis.crypto.randomUUID() : `${Date.now().toString(36)}-${Math.random().toString(36).slice(2)}`;
+      const emptyState = () => ({ subjects: [], schedule: [], tasks: [], focusSessions: [] });
+      let state = loadState();
+      let currentView = 'dashboard';
+      let taskFilter = 'all';
+      let modalType = null;
+      let editingId = null;
+      let confirmCallback = null;
+      let toastTimeout = null;
+      let timerState = { mode: 'focus', remaining: FOCUS_DURATION, running: false, endsAt: null, intervalId: null };
+
+      function loadState() {
+        try {
+          if (typeof localStorage === 'undefined') return emptyState();
+          const saved = localStorage.getItem(STORAGE_KEY);
+          if (!saved) return emptyState();
+          return sanitizeState(JSON.parse(saved));
+        } catch (error) {
+          return emptyState();
+        }
+      }
+
+      function sanitizeState(value) {
+        const source = value && typeof value === 'object' ? value : {};
+        const subjects = Array.isArray(source.subjects) ? source.subjects.filter(item => item && typeof item.name === 'string' && item.name.trim()).map(item => ({
+          id: String(item.id || uid()), name: item.name.trim().slice(0, 60),
+          color: /^#[0-9a-f]{6}$/i.test(item.color) ? item.color : COLORS[0], createdAt: item.createdAt || new Date().toISOString()
+        })) : [];
+        const subjectIds = new Set(subjects.map(subject => subject.id));
+        const validTime = value => /^([01]\d|2[0-3]):[0-5]\d$/.test(value || '');
+        const schedule = Array.isArray(source.schedule) ? source.schedule.filter(item => item && Number.isInteger(Number(item.day)) && Number(item.day) >= 0 && Number(item.day) <= 6 && subjectIds.has(String(item.subjectId)) && validTime(item.start) && validTime(item.end) && item.end > item.start).map(item => ({
+          id: String(item.id || uid()), day: Number(item.day), subjectId: String(item.subjectId), start: item.start, end: item.end
+        })) : [];
+        const tasks = Array.isArray(source.tasks) ? source.tasks.filter(item => item && typeof item.title === 'string' && item.title.trim()).map(item => ({
+          id: String(item.id || uid()), title: item.title.trim().slice(0, 140),
+          subjectId: subjectIds.has(String(item.subjectId)) ? String(item.subjectId) : '',
+          dueDate: /^\d{4}-\d{2}-\d{2}$/.test(item.dueDate || '') ? item.dueDate : '', completed: Boolean(item.completed), createdAt: item.createdAt || new Date().toISOString()
+        })) : [];
+        const focusSessions = Array.isArray(source.focusSessions) ? source.focusSessions.filter(item => item && /^\d{4}-\d{2}-\d{2}$/.test(item.date || '') && Number(item.minutes) > 0).map(item => ({
+          id: String(item.id || uid()), date: item.date, minutes: Math.round(Number(item.minutes))
+        })) : [];
+        return { subjects, schedule, tasks, focusSessions };
+      }
+
+      function saveState() {
+        try {
+          if (typeof localStorage === 'undefined') return false;
+          localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+          return true;
+        } catch (error) {
+          showToast('تعذر حفظ البيانات على هذا المتصفح.');
+          return false;
+        }
+      }
+
+      function commit(message) {
+        saveState(); renderAll(); if (message) showToast(message);
+      }
+
+      function toISODate(date) {
+        const year = date.getFullYear();
+        const month = String(date.getMonth() + 1).padStart(2, '0');
+        const day = String(date.getDate()).padStart(2, '0');
+        return `${year}-${month}-${day}`;
+      }
+      function todayISO() { return toISODate(new Date()); }
+      function formatFullDate(date) { return new Intl.DateTimeFormat('ar', { weekday: 'long', day: 'numeric', month: 'long' }).format(date); }
+      function formatShortDate(dateString) {
+        if (!dateString) return 'بدون تاريخ';
+        const date = new Date(`${dateString}T12:00:00`);
+        if (Number.isNaN(date.getTime())) return dateString;
+        if (dateString === todayISO()) return 'اليوم';
+        const tomorrow = new Date(); tomorrow.setDate(tomorrow.getDate() + 1);
+        if (dateString === toISODate(tomorrow)) return 'غداً';
+        return new Intl.DateTimeFormat('ar', { day: 'numeric', month: 'short' }).format(date);
+      }
+      function getTodayIndex() { return (new Date().getDay() + 1) % 7; }
+      function getGreeting() {
+        const hour = new Date().getHours();
+        if (hour < 12) return 'صباح الخير';
+        if (hour < 18) return 'مساء النور';
+        return 'مساء الخير';
+      }
+      function getSubject(id) { return state.subjects.find(subject => subject.id === id); }
+      function getTask(id) { return state.tasks.find(task => task.id === id); }
+      function getScheduleItem(id) { return state.schedule.find(item => item.id === id); }
+      function taskPercentage(tasks = state.tasks) {
+        if (!tasks.length) return 0;
+        return Math.round(tasks.filter(task => task.completed).length / tasks.length * 100);
+      }
+      function focusMinutes(date = todayISO()) {
+        return state.focusSessions.filter(session => session.date === date).reduce((total, session) => total + session.minutes, 0);
+      }
+      function formatMinutes(minutes) {
+        if (minutes < 60) return `${minutes} د`;
+        const hours = Math.floor(minutes / 60); const remaining = minutes % 60;
+        return `${hours} س${remaining ? ` ${remaining} د` : ''}`;
+      }
+      function subjectStats(subjectId) {
+        const tasks = state.tasks.filter(task => task.subjectId === subjectId);
+        return { total: tasks.length, completed: tasks.filter(task => task.completed).length, percent: taskPercentage(tasks) };
+      }
+      function statCard(iconName, label, value, note, color = '') {
+        return `<article class="stat-card"><div class="stat-top"><span>${escapeHtml(label)}</span><span class="stat-icon ${color}">${icon(iconName)}</span></div><strong class="stat-value">${escapeHtml(value)}</strong><span class="stat-note">${escapeHtml(note)}</span></article>`;
+      }
+      function emptyStateBlock(iconName, title, text, action = '') {
+        return `<div class="empty-state"><span class="empty-icon">${icon(iconName)}</span><h3>${escapeHtml(title)}</h3><p>${escapeHtml(text)}</p>${action}</div>`;
+      }
+
+      function renderAll() {
+        renderDashboard(); renderSubjects(); renderSchedule(); renderTasks(); renderStats(); updateTimerUI();
+      }
+
+      function renderDashboard() {
+        const completed = state.tasks.filter(task => task.completed).length;
+        const percent = taskPercentage();
+        const todayIndex = getTodayIndex();
+        const todaySchedule = state.schedule.filter(item => item.day === todayIndex).sort((a, b) => a.start.localeCompare(b.start));
+        const pendingTasks = state.tasks.filter(task => !task.completed).sort((a, b) => (a.dueDate || '9999-12-31').localeCompare(b.dueDate || '9999-12-31')).slice(0, 4);
+        $('#dashboardContent').innerHTML = `
+          <div class="page-heading"><div><span class="eyebrow">${escapeHtml(formatFullDate(new Date()))}</span><h1>${getGreeting()} 👋</h1><p>لنبدأ يوماً دراسياً منظمًا وهادئًا.</p></div><button class="button primary" type="button" data-action="add-task">${icon('plus')}إضافة مهمة</button></div>
+          <div class="stats-grid">${statCard('book', 'المواد الدراسية', state.subjects.length, 'مادة في خطتك')}${statCard('check-square', 'مهام مكتملة', `${completed} من ${state.tasks.length}`, 'أنجزت حتى الآن', 'success')}${statCard('calendar', 'حصص هذا الأسبوع', state.schedule.length, 'حصة دراسية', 'warning')}${statCard('clock', 'تركيز اليوم', formatMinutes(focusMinutes()), 'وقت المذاكرة')}</div>
+          <section class="dashboard-hero"><div class="hero-content"><span class="hero-kicker">خطتك الدراسية</span><h2>${percent ? 'واصل التقدم، أنت تفعل ذلك!' : 'ابدأ أول خطوة اليوم'}</h2><p>${state.tasks.length ? `أنجزت ${completed} من ${state.tasks.length} مهمة. كل خطوة صغيرة تصنع فرقاً كبيراً.` : 'أضف مهامك الدراسية وابدأ بالتركيز على أهمها.'}</p><div class="hero-actions"><button class="button primary" type="button" data-view="timer">${icon('play')}ابدأ جلسة تركيز</button><button class="button ghost" type="button" data-view="tasks">${icon('check-square')}عرض مهامي</button></div></div><div class="hero-ring" style="--ring-progress:${percent * 3.6}deg"><div class="hero-ring-inner"><strong>${percent}%</strong><span>إنجاز المهام</span></div></div></section>
+          <div class="dashboard-grid"><section class="panel"><div class="panel-header"><h2>حصص اليوم · ${DAYS[todayIndex]}</h2><button class="text-button" type="button" data-view="schedule">الجدول الكامل</button></div><div class="dashboard-list">${todaySchedule.length ? todaySchedule.map(item => {
+            const subject = getSubject(item.subjectId);
+            return `<div class="list-row"><span class="color-dot" style="--dot-color:${subject.color}"></span><div class="list-row-main"><h3>${escapeHtml(subject.name)}</h3><p>حصة مذاكرة</p></div><time class="list-time">${item.start} - ${item.end}</time></div>`;
+          }).join('') : emptyStateBlock('calendar', 'لا توجد حصص اليوم', 'استمتع بوقتك أو أضف حصة جديدة لليوم.', `<button class="button secondary" type="button" data-view="schedule">${icon('plus')}إضافة حصة</button>`)}</div></section>
+          <section class="panel"><div class="panel-header"><h2>مهام تنتظرك</h2><button class="text-button" type="button" data-view="tasks">عرض الكل</button></div><div class="dashboard-list">${pendingTasks.length ? pendingTasks.map(task => {
+            const subject = getSubject(task.subjectId);
+            return `<div class="list-row"><span class="stat-icon">${icon('check-square')}</span><div class="list-row-main"><h3>${escapeHtml(task.title)}</h3><p>${subject ? escapeHtml(subject.name) : 'مهمة عامة'} · ${escapeHtml(formatShortDate(task.dueDate))}</p></div></div>`;
+          }).join('') : emptyStateBlock('check-square', 'لا توجد مهام معلقة', 'أنجزت كل مهامك. عمل رائع!', `<button class="button secondary" type="button" data-action="add-task">${icon('plus')}إضافة مهمة</button>`)}</div></section></div>
+          <div class="quick-actions"><button class="quick-action" type="button" data-view="subjects"><span class="stat-icon">${icon('book')}</span><span><strong>إدارة المواد</strong><small>أضف وعدّل موادك</small></span></button><button class="quick-action" type="button" data-view="schedule"><span class="stat-icon warning">${icon('calendar')}</span><span><strong>جدول الأسبوع</strong><small>نظّم حصصك</small></span></button><button class="quick-action" type="button" data-view="timer"><span class="stat-icon success">${icon('timer')}</span><span><strong>مؤقت التركيز</strong><small>25 دقيقة من التركيز</small></span></button><button class="quick-action" type="button" data-view="stats"><span class="stat-icon">${icon('chart')}</span><span><strong>تقدمك</strong><small>شاهد إحصائياتك</small></span></button></div>`;
+      }
+
+      function renderSubjects() {
+        const container = $('#subjectsContent');
+        if (!state.subjects.length) {
+          container.innerHTML = emptyStateBlock('book', 'ابدأ بإضافة أول مادة', 'المواد تساعدك على تنظيم الحصص والمهام ومتابعة تقدمك.', `<button class="button primary" type="button" data-action="add-subject">${icon('plus')}إضافة مادة</button>`); return;
+        }
+        container.innerHTML = `<div class="subject-grid">${state.subjects.map(subject => {
+          const stats = subjectStats(subject.id); const softColor = `${subject.color}18`;
+          return `<article class="subject-card" style="--subject-color:${subject.color};--subject-soft:${softColor}"><div class="subject-card-top"><span class="subject-symbol">${icon('book')}</span><div><button class="icon-button" type="button" data-action="edit-subject" data-id="${escapeHtml(subject.id)}" aria-label="تعديل ${escapeHtml(subject.name)}">${icon('edit')}</button><button class="icon-button delete" type="button" data-action="delete-subject" data-id="${escapeHtml(subject.id)}" aria-label="حذف ${escapeHtml(subject.name)}">${icon('trash')}</button></div></div><h2>${escapeHtml(subject.name)}</h2><p>${stats.total ? `${stats.completed} من ${stats.total} مهمة مكتملة` : 'لا توجد مهام لهذه المادة بعد'}</p><div class="subject-progress"><div class="progress-label"><span>نسبة الإنجاز</span><strong>${stats.percent}%</strong></div><div class="progress-track"><div class="progress-fill" style="width:${stats.percent}%"></div></div></div></article>`;
+        }).join('')}</div>`;
+      }
+
+      function scheduleMinutes(item) {
+        const toMinutes = time => Number(time.split(':')[0]) * 60 + Number(time.split(':')[1]);
+        return toMinutes(item.end) - toMinutes(item.start);
+      }
+      function renderSchedule() {
+        const container = $('#scheduleContent');
+        const totalMinutes = state.schedule.reduce((total, item) => total + scheduleMinutes(item), 0);
+        const summary = `<div class="week-summary"><span class="summary-chip"><strong>${state.schedule.length}</strong> حصة أسبوعياً</span><span class="summary-chip"><strong>${formatMinutes(totalMinutes)}</strong> وقت مذاكرة</span><span class="summary-chip">يتكرر الجدول كل أسبوع</span></div>`;
+        if (!state.schedule.length) {
+          container.innerHTML = summary + emptyStateBlock('calendar', 'جدولك الأسبوعي بانتظارك', 'أضف مادة ووقتاً مناسباً، وسنرتب لك باقي الأسبوع.', `<button class="button primary" type="button" data-action="add-schedule">${icon('plus')}إضافة حصة</button>`); return;
+        }
+        const todayIndex = getTodayIndex();
+        container.innerHTML = summary + `<div class="week-grid">${DAYS.map((day, dayIndex) => {
+          const items = state.schedule.filter(item => item.day === dayIndex).sort((a, b) => a.start.localeCompare(b.start));
+          return `<article class="day-card ${dayIndex === todayIndex ? 'today' : ''}"><div class="day-heading"><h3>${day}</h3>${dayIndex === todayIndex ? '<span class="today-badge">اليوم</span>' : ''}</div><div class="day-items">${items.length ? items.map(item => {
+            const subject = getSubject(item.subjectId);
+            return `<div class="schedule-item"><div class="schedule-item-top"><span class="color-dot" style="--dot-color:${subject.color}"></span><strong>${escapeHtml(subject.name)}</strong></div><time>${item.start} - ${item.end}</time><div class="schedule-actions"><button class="icon-button" type="button" data-action="edit-schedule" data-id="${escapeHtml(item.id)}" aria-label="تعديل حصة ${escapeHtml(subject.name)}">${icon('edit')}</button><button class="icon-button delete" type="button" data-action="delete-schedule" data-id="${escapeHtml(item.id)}" aria-label="حذف حصة ${escapeHtml(subject.name)}">${icon('trash')}</button></div></div>`;
+          }).join('') : '<p class="day-empty">لا توجد حصص</p>'}</div></article>`;
+        }).join('')}</div>`;
+      }
+
+      function renderTasks() {
+        const container = $('#tasksContent');
+        const filters = [{ id: 'all', label: 'الكل' }, { id: 'pending', label: 'قيد الإنجاز' }, { id: 'completed', label: 'المكتملة' }];
+        const filtered = state.tasks.filter(task => taskFilter === 'all' || (taskFilter === 'completed' ? task.completed : !task.completed)).sort((a, b) => Number(a.completed) - Number(b.completed) || (a.dueDate || '9999-12-31').localeCompare(b.dueDate || '9999-12-31'));
+        const toolbar = `<div class="task-toolbar"><div class="filter-chips">${filters.map(filter => `<button class="filter-chip ${taskFilter === filter.id ? 'active' : ''}" type="button" data-action="task-filter" data-filter="${filter.id}">${filter.label}</button>`).join('')}</div><span class="task-count">${filtered.length} مهمة</span></div>`;
+        if (!state.tasks.length) {
+          container.innerHTML = toolbar + emptyStateBlock('check-square', 'لا توجد مهام بعد', 'أضف واجباً أو مشروعاً، ثم علّم عليه عند إنجازه.', `<button class="button primary" type="button" data-action="add-task">${icon('plus')}إضافة مهمة</button>`); return;
+        }
+        if (!filtered.length) {
+          container.innerHTML = toolbar + emptyStateBlock('check-square', 'لا توجد مهام في هذا القسم', 'جرّب اختيار قسم آخر لعرض مهامك.'); return;
+        }
+        container.innerHTML = toolbar + `<div class="task-list">${filtered.map(task => {
+          const subject = getSubject(task.subjectId); const overdue = task.dueDate && task.dueDate < todayISO() && !task.completed;
+          const pillColor = subject ? subject.color : '#6558d9'; const pillSoft = subject ? `${subject.color}18` : '#eeecff';
+          return `<article class="task-item ${task.completed ? 'completed' : ''}"><input class="task-checkbox" type="checkbox" data-task-toggle="${escapeHtml(task.id)}" ${task.completed ? 'checked' : ''} aria-label="تحديد ${escapeHtml(task.title)} كمكتملة"><div class="task-body"><h3>${escapeHtml(task.title)}</h3><div class="task-meta"><span class="subject-pill" style="--pill-color:${pillColor};--pill-soft:${pillSoft}">${subject ? escapeHtml(subject.name) : 'مهمة عامة'}</span><span class="due-date ${overdue ? 'overdue' : ''}">${escapeHtml(formatShortDate(task.dueDate))}${overdue ? ' · متأخرة' : ''}</span></div></div><div class="task-actions"><span class="status-badge ${task.completed ? 'done' : ''}">${task.completed ? 'مكتملة' : 'قيد الإنجاز'}</span><button class="icon-button" type="button" data-action="edit-task" data-id="${escapeHtml(task.id)}" aria-label="تعديل ${escapeHtml(task.title)}">${icon('edit')}</button><button class="icon-button delete" type="button" data-action="delete-task" data-id="${escapeHtml(task.id)}" aria-label="حذف ${escapeHtml(task.title)}">${icon('trash')}</button></div></article>`;
+        }).join('')}</div>`;
+      }
+
+      function renderStats() {
+        const container = $('#statsContent');
+        const completed = state.tasks.filter(task => task.completed).length; const percent = taskPercentage();
+        const totalFocus = state.focusSessions.reduce((total, session) => total + session.minutes, 0);
+        const days = Array.from({ length: 7 }, (_, index) => {
+          const date = new Date(); date.setDate(date.getDate() - (6 - index));
+          return { date, label: new Intl.DateTimeFormat('ar', { weekday: 'short' }).format(date), minutes: focusMinutes(toISODate(date)) };
+        });
+        const maxMinutes = Math.max(...days.map(day => day.minutes), 1);
+        const message = percent === 100 && state.tasks.length ? 'رائع! أنجزت كل مهامك. استمر على هذا النحو.' : percent >= 50 ? 'أنت تتقدم بثبات. واصل المذاكرة بهدوء.' : state.tasks.length ? 'كل مهمة تنجزها تقرّبك من هدفك. ابدأ بأسهل مهمة.' : 'أضف مهامك لتبدأ في قياس تقدمك الدراسي.';
+        container.innerHTML = `<section class="panel stats-hero"><div class="stats-ring" style="--ring-progress:${percent * 3.6}deg"><div class="stats-ring-inner"><strong>${percent}%</strong><span>نسبة الإنجاز</span></div></div><div><h2>${escapeHtml(message)}</h2><p>أنجزت ${completed} من أصل ${state.tasks.length} مهمة، وقضيت ${formatMinutes(totalFocus)} في جلسات تركيز.</p></div></section><div class="stats-grid">${statCard('check-square', 'إجمالي المهام', state.tasks.length, `${completed} مكتملة`, 'success')}${statCard('target', 'المهام المتبقية', state.tasks.length - completed, 'خطوة تلو الأخرى', 'warning')}${statCard('timer', 'جلسات التركيز', state.focusSessions.length, 'جلسة مكتملة')}${statCard('clock', 'إجمالي التركيز', formatMinutes(totalFocus), 'على هذا الجهاز')}</div><div class="stats-columns"><section class="panel"><div class="panel-header"><h2>التقدم حسب المادة</h2><span class="task-count">${state.subjects.length} مواد</span></div>${state.subjects.length ? `<div class="subject-progress-list">${state.subjects.map(subject => {
+          const stats = subjectStats(subject.id);
+          return `<div><div class="subject-progress-row-top"><span>${escapeHtml(subject.name)}</span><span>${stats.completed} من ${stats.total} · ${stats.percent}%</span></div><div class="progress-track" style="--subject-color:${subject.color}"><div class="progress-fill" style="width:${stats.percent}%"></div></div></div>`;
+        }).join('')}</div>` : '<p class="day-empty">أضف مواداً ومهاماً لعرض تقدمك هنا.</p>'}</section><section class="panel"><div class="panel-header"><h2>دقائق التركيز · آخر 7 أيام</h2><span class="task-count">${formatMinutes(days.reduce((total, day) => total + day.minutes, 0))}</span></div><div class="chart">${days.map(day => `<div class="chart-column"><span class="chart-value">${day.minutes ? day.minutes : ''}</span><div class="chart-bar-wrap"><div class="chart-bar" style="height:${day.minutes ? Math.max(8, day.minutes / maxMinutes * 100) : 4}%"></div></div><span class="chart-label">${escapeHtml(day.label)}</span></div>`).join('')}</div></section></div>`;
+      }
+
+      function isPhoneLayout() {
+        return window.innerWidth <= 700;
+      }
+      function openMenu() {
+        if (!isPhoneLayout()) return;
+        const sidebar = $('#appSidebar');
+        sidebar.classList.add('open');
+        sidebar.setAttribute('aria-hidden', 'false');
+        sidebar.removeAttribute('inert');
+        $('#menuBackdrop').hidden = false;
+        $('#menuToggle').setAttribute('aria-expanded', 'true');
+        $('#menuToggle').setAttribute('aria-label', 'إغلاق قائمة التنقل');
+        document.body.classList.add('menu-open');
+        setTimeout(() => { const closeButton = $('.sidebar-close'); if (closeButton && sidebar.classList.contains('open')) closeButton.focus(); }, 0);
+      }
+      function closeMenu(returnFocus = false) {
+        const sidebar = $('#appSidebar');
+        const wasOpen = sidebar.classList.contains('open');
+        sidebar.classList.remove('open');
+        $('#menuBackdrop').hidden = true;
+        $('#menuToggle').setAttribute('aria-expanded', 'false');
+        $('#menuToggle').setAttribute('aria-label', 'فتح قائمة التنقل');
+        document.body.classList.remove('menu-open');
+        if (returnFocus && wasOpen) $('#menuToggle').focus();
+        if (isPhoneLayout()) {
+          sidebar.setAttribute('aria-hidden', 'true');
+          sidebar.setAttribute('inert', '');
+        } else {
+          sidebar.removeAttribute('aria-hidden');
+          sidebar.removeAttribute('inert');
+        }
+      }
+      function toggleMenu() {
+        if ($('#appSidebar').classList.contains('open')) closeMenu(true);
+        else openMenu();
+      }
+      function syncMenu() {
+        if (!isPhoneLayout() || !$('#appSidebar').classList.contains('open')) closeMenu();
+      }
+
+      function setView(view) {
+        if (!$$('[data-view-panel]').some(panel => panel.dataset.viewPanel === view)) return;
+        closeMenu($('#appSidebar').classList.contains('open'));
+        currentView = view;
+        $$('[data-view-panel]').forEach(panel => { panel.hidden = panel.dataset.viewPanel !== view; });
+        $$('.nav-item').forEach(button => button.classList.toggle('active', button.dataset.view === view));
+        if (view === 'dashboard') renderDashboard();
+        if (view === 'subjects') renderSubjects();
+        if (view === 'schedule') renderSchedule();
+        if (view === 'tasks') renderTasks();
+        if (view === 'stats') renderStats();
+        if (view === 'timer') updateTimerUI();
+      }
+
+      function openModalShell(type, title, content) {
+        closeMenu();
+        modalType = type; $('#modalTitle').textContent = title; $('#modalForm').innerHTML = content; $('#modalBackdrop').hidden = false; document.body.classList.add('modal-open');
+        setTimeout(() => { const firstInput = $('#modalForm input:not([type="hidden"]), #modalForm select'); if (firstInput) firstInput.focus(); }, 0);
+      }
+      function closeModal() {
+        $('#modalBackdrop').hidden = true; document.body.classList.remove('modal-open'); $('#modalForm').innerHTML = ''; modalType = null; editingId = null; confirmCallback = null;
+      }
+      function formActions(submitLabel = 'حفظ') {
+        return `<div class="form-actions"><button class="button primary" type="submit">${icon('check')}${submitLabel}</button><button class="button ghost" type="button" data-action="close-modal">إلغاء</button></div>`;
+      }
+      function openSubjectModal(id = null) {
+        const subject = id ? getSubject(id) : null; editingId = id;
+        openModalShell('subject', subject ? 'تعديل المادة' : 'إضافة مادة جديدة', `<div class="form-grid"><label class="field">اسم المادة<input name="name" type="text" required maxlength="60" placeholder="مثال: الرياضيات" value="${escapeHtml(subject ? subject.name : '')}"></label><label class="field">لون المادة<input name="color" type="color" value="${subject ? subject.color : COLORS[0]}"><span class="field-hint">استخدمه لتمييز المادة في الجدول والمهام.</span></label></div>${formActions(subject ? 'حفظ التعديلات' : 'إضافة المادة')}`);
+      }
+      function openScheduleModal(id = null) {
+        if (!state.subjects.length) { showToast('أضف مادة دراسية أولاً.'); openSubjectModal(); return; }
+        const item = id ? getScheduleItem(id) : null; editingId = id;
+        const selectedDay = item ? item.day : getTodayIndex(); const selectedSubject = item ? item.subjectId : state.subjects[0].id;
+        openModalShell('schedule', item ? 'تعديل الحصة' : 'إضافة حصة دراسية', `<div class="form-grid"><div class="form-row"><label class="field">اليوم<select name="day">${DAYS.map((day, index) => `<option value="${index}" ${index === selectedDay ? 'selected' : ''}>${day}</option>`).join('')}</select></label><label class="field">المادة<select name="subjectId">${state.subjects.map(subject => `<option value="${escapeHtml(subject.id)}" ${subject.id === selectedSubject ? 'selected' : ''}>${escapeHtml(subject.name)}</option>`).join('')}</select></label></div><div class="form-row"><label class="field">وقت البداية<input name="start" type="time" required value="${item ? item.start : '16:00'}"></label><label class="field">وقت النهاية<input name="end" type="time" required value="${item ? item.end : '17:00'}"></label></div><span class="field-hint">الجدول يتكرر تلقائياً كل أسبوع.</span></div>${formActions(item ? 'حفظ التعديلات' : 'إضافة الحصة')}`);
+      }
+      function openTaskModal(id = null) {
+        const task = id ? getTask(id) : null; editingId = id;
+        openModalShell('task', task ? 'تعديل المهمة' : 'إضافة مهمة دراسية', `<div class="form-grid"><label class="field">عنوان المهمة<input name="title" type="text" required maxlength="140" placeholder="مثال: حل تمارين الفصل الثالث" value="${escapeHtml(task ? task.title : '')}"></label><div class="form-row"><label class="field">المادة <span class="field-hint">(اختياري)</span><select name="subjectId"><option value="">مهمة عامة</option>${state.subjects.map(subject => `<option value="${escapeHtml(subject.id)}" ${task && task.subjectId === subject.id ? 'selected' : ''}>${escapeHtml(subject.name)}</option>`).join('')}</select></label><label class="field">تاريخ الاستحقاق <span class="field-hint">(اختياري)</span><input name="dueDate" type="date" value="${task ? task.dueDate : todayISO()}"></label></div>${task ? `<label class="field"><span><input name="completed" type="checkbox" ${task.completed ? 'checked' : ''} style="width:auto;min-height:auto;accent-color:var(--primary)"> المهمة مكتملة</span></label>` : ''}</div>${formActions(task ? 'حفظ التعديلات' : 'إضافة المهمة')}`);
+      }
+      function openConfirm(title, message, callback) {
+        closeMenu();
+        modalType = 'confirm'; confirmCallback = callback; $('#modalTitle').textContent = title;
+        $('#modalForm').innerHTML = `<p class="confirm-message">${escapeHtml(message)}</p><div class="form-actions"><button class="button danger" type="submit">${icon('trash')}تأكيد الحذف</button><button class="button ghost" type="button" data-action="close-modal">إلغاء</button></div>`;
+        $('#modalBackdrop').hidden = false; document.body.classList.add('modal-open');
+      }
+      function requestDelete(type, id) {
+        if (type === 'subject') {
+          const subject = getSubject(id); if (!subject) return;
+          openConfirm('حذف المادة', `سيتم حذف «${subject.name}» وحصصها من الجدول. ستبقى مهامها لكنها ستصبح مهاماً عامة.`, () => {
+            state.subjects = state.subjects.filter(subject => subject.id !== id); state.schedule = state.schedule.filter(item => item.subjectId !== id);
+            state.tasks.forEach(task => { if (task.subjectId === id) task.subjectId = ''; }); commit('تم حذف المادة.');
+          });
+        }
+        if (type === 'schedule') {
+          const item = getScheduleItem(id); if (!item) return;
+          openConfirm('حذف الحصة', 'هل تريد حذف هذه الحصة من الجدول الأسبوعي؟', () => { state.schedule = state.schedule.filter(scheduleItem => scheduleItem.id !== id); commit('تم حذف الحصة.'); });
+        }
+        if (type === 'task') {
+          const task = getTask(id); if (!task) return;
+          openConfirm('حذف المهمة', `هل تريد حذف مهمة «${task.title}» نهائياً؟`, () => { state.tasks = state.tasks.filter(taskItem => taskItem.id !== id); commit('تم حذف المهمة.'); });
+        }
+      }
+      function showToast(message) {
+        const toast = $('#toast'); toast.textContent = message; toast.hidden = false; clearTimeout(toastTimeout);
+        toastTimeout = setTimeout(() => { toast.hidden = true; }, 3500);
+      }
+
+      function updateTimerUI() {
+        const isFocus = timerState.mode === 'focus'; const duration = isFocus ? FOCUS_DURATION : BREAK_DURATION;
+        const minutes = Math.floor(timerState.remaining / 60); const seconds = timerState.remaining % 60;
+        const progress = Math.min(100, Math.max(0, (duration - timerState.remaining) / duration * 100));
+        $('#timerDisplay').textContent = `${String(minutes).padStart(2, '0')}:${String(seconds).padStart(2, '0')}`;
+        $('#timerModeLabel').textContent = isFocus ? 'جلسة تركيز' : 'وقت استراحة';
+        $('#timerHint').textContent = timerState.running ? (isFocus ? 'أنت تركز الآن' : 'استرح قليلاً') : timerState.remaining === duration ? 'جاهز للبدء؟' : 'تم إيقاف المؤقت';
+        $('#timerRing').classList.toggle('break', !isFocus); $('#timerRing').style.setProperty('--timer-progress', `${progress}%`);
+        $$('.timer-mode-button').forEach(button => button.classList.toggle('active', button.dataset.mode === timerState.mode));
+        $('#timerToggle').innerHTML = `${icon(timerState.running ? 'pause' : 'play')}${timerState.running ? 'إيقاف مؤقت' : isFocus ? 'ابدأ التركيز' : 'ابدأ الاستراحة'}`;
+        $('#timerStatus').textContent = timerState.running ? (isFocus ? 'أنت تركز الآن — أنت قادر!' : 'خُذ قسطاً من الراحة وعُد بنشاط.') : timerState.remaining === duration ? 'اختَر مهمة وابدأ التركيز بهدوء.' : 'المؤقت متوقف. تابع عندما تكون جاهزاً.';
+        $('#timerTodayMinutes').textContent = formatMinutes(focusMinutes());
+      }
+      function stopTimerInterval() { if (timerState.intervalId) clearInterval(timerState.intervalId); timerState.intervalId = null; }
+      function pauseTimer() {
+        if (!timerState.running) return;
+        timerState.remaining = Math.max(0, Math.ceil((timerState.endsAt - Date.now()) / 1000)); timerState.running = false; timerState.endsAt = null; stopTimerInterval(); updateTimerUI();
+      }
+      function startTimer() {
+        if (timerState.running) { pauseTimer(); return; }
+        if (timerState.remaining <= 0) timerState.remaining = timerState.mode === 'focus' ? FOCUS_DURATION : BREAK_DURATION;
+        timerState.running = true; timerState.endsAt = Date.now() + timerState.remaining * 1000; stopTimerInterval(); timerState.intervalId = setInterval(tickTimer, 250); updateTimerUI();
+      }
+      function resetTimer() {
+        stopTimerInterval(); timerState.running = false; timerState.endsAt = null; timerState.remaining = timerState.mode === 'focus' ? FOCUS_DURATION : BREAK_DURATION; updateTimerUI();
+      }
+      function setTimerMode(mode) {
+        if (mode !== 'focus' && mode !== 'break') return;
+        stopTimerInterval(); timerState.mode = mode; timerState.running = false; timerState.endsAt = null; timerState.remaining = mode === 'focus' ? FOCUS_DURATION : BREAK_DURATION; updateTimerUI();
+      }
+      function completeTimer() {
+        stopTimerInterval(); const finishedMode = timerState.mode; timerState.running = false; timerState.endsAt = null;
+        if (finishedMode === 'focus') {
+          state.focusSessions.push({ id: uid(), date: todayISO(), minutes: 25 }); saveState(); timerState.mode = 'break'; timerState.remaining = BREAK_DURATION;
+          showToast('أحسنت! أكملت 25 دقيقة. خذ استراحة 5 دقائق.');
+        } else {
+          timerState.mode = 'focus'; timerState.remaining = FOCUS_DURATION; showToast('انتهت الاستراحة. جاهز لجلسة تركيز جديدة؟');
+        }
+        renderDashboard(); renderStats(); updateTimerUI();
+      }
+      function tickTimer() {
+        if (!timerState.running) return;
+        const next = Math.max(0, Math.ceil((timerState.endsAt - Date.now()) / 1000));
+        if (next !== timerState.remaining) { timerState.remaining = next; updateTimerUI(); }
+        if (next <= 0) completeTimer();
+      }
+
+      document.addEventListener('click', event => {
+        const viewButton = event.target.closest('[data-view]');
+        if (viewButton) { event.preventDefault(); setView(viewButton.dataset.view); return; }
+        const button = event.target.closest('[data-action]'); if (!button) return;
+        const action = button.dataset.action; const id = button.dataset.id;
+        if (action === 'add-subject') openSubjectModal();
+        if (action === 'edit-subject') openSubjectModal(id);
+        if (action === 'delete-subject') requestDelete('subject', id);
+        if (action === 'add-schedule') openScheduleModal();
+        if (action === 'edit-schedule') openScheduleModal(id);
+        if (action === 'delete-schedule') requestDelete('schedule', id);
+        if (action === 'add-task') openTaskModal();
+        if (action === 'edit-task') openTaskModal(id);
+        if (action === 'delete-task') requestDelete('task', id);
+        if (action === 'task-filter') { taskFilter = button.dataset.filter; renderTasks(); }
+        if (action === 'timer-toggle') startTimer();
+        if (action === 'timer-reset') resetTimer();
+        if (action === 'timer-mode') setTimerMode(button.dataset.mode);
+        if (action === 'toggle-menu') toggleMenu();
+        if (action === 'close-menu') closeMenu(true);
+        if (action === 'close-modal') closeModal();
+      });
+      document.addEventListener('change', event => {
+        const checkbox = event.target.closest('[data-task-toggle]'); if (!checkbox) return;
+        const task = getTask(checkbox.dataset.taskToggle); if (!task) return;
+        task.completed = checkbox.checked; commit(task.completed ? 'أحسنت! تم إنجاز المهمة.' : 'أعيدت المهمة إلى قائمة الإنجاز.');
+      });
+      $('#modalForm').addEventListener('submit', event => {
+        event.preventDefault(); const data = new FormData(event.currentTarget); const isEditing = Boolean(editingId);
+        if (modalType === 'subject') {
+          const name = String(data.get('name') || '').trim(); const color = String(data.get('color') || COLORS[0]); if (!name) return;
+          if (isEditing) { const subject = getSubject(editingId); if (subject) Object.assign(subject, { name, color }); }
+          else state.subjects.push({ id: uid(), name, color, createdAt: new Date().toISOString() });
+          closeModal(); commit(isEditing ? 'تم حفظ تعديلات المادة.' : 'تمت إضافة المادة.');
+        }
+        if (modalType === 'schedule') {
+          const day = Number(data.get('day')); const subjectId = String(data.get('subjectId') || ''); const start = String(data.get('start') || ''); const end = String(data.get('end') || '');
+          if (!getSubject(subjectId) || !start || !end || end <= start) { showToast('تأكد من اختيار المادة ووقت نهاية لاحق للبدء.'); return; }
+          if (isEditing) { const item = getScheduleItem(editingId); if (item) Object.assign(item, { day, subjectId, start, end }); }
+          else state.schedule.push({ id: uid(), day, subjectId, start, end });
+          closeModal(); commit(isEditing ? 'تم حفظ تعديلات الحصة.' : 'تمت إضافة الحصة.');
+        }
+        if (modalType === 'task') {
+          const title = String(data.get('title') || '').trim(); const subjectId = String(data.get('subjectId') || ''); const dueDate = String(data.get('dueDate') || ''); if (!title) return;
+          if (isEditing) { const task = getTask(editingId); if (task) Object.assign(task, { title, subjectId: getSubject(subjectId) ? subjectId : '', dueDate, completed: Boolean(data.get('completed')) }); }
+          else state.tasks.push({ id: uid(), title, subjectId: getSubject(subjectId) ? subjectId : '', dueDate, completed: false, createdAt: new Date().toISOString() });
+          closeModal(); commit(isEditing ? 'تم حفظ تعديلات المهمة.' : 'تمت إضافة المهمة.');
+        }
+        if (modalType === 'confirm' && confirmCallback) { const callback = confirmCallback; closeModal(); callback(); }
+      });
+      $('#modalBackdrop').addEventListener('click', event => { if (event.target === $('#modalBackdrop')) closeModal(); });
+      document.addEventListener('keydown', event => {
+        if (event.key !== 'Escape') return;
+        if (!$('#modalBackdrop').hidden) closeModal();
+        else if ($('#appSidebar').classList.contains('open')) closeMenu(true);
+      });
+      window.addEventListener('resize', syncMenu);
+      $('#todayLabel').textContent = formatFullDate(new Date()); renderAll(); setView('dashboard');
+    })();
+  </script>
+</body>
+</html>
